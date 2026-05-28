@@ -1,6 +1,6 @@
 # BetterMaces
 
-[![banner](https://randomtools.neocities.org/bettermaces_banner2.png)
+![banner](https://randomtools.neocities.org/bettermaces_banner2.png)
 
 Welcome to BetterMaces! This plugin completely overhauls vanilla Minecraft mace mechanics by adding progressive custom tiers, catastrophic legendary abilities, and balancing elements like tactical cooldowns. Designed for high-intensity survival, PvP, and RPG servers.
 
